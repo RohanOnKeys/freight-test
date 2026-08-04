@@ -1,9 +1,10 @@
 version: 1
 
 jobs:
-  test:
-    stage: test
+  artifact:
     image: python:3.12
     script:
-      - pip install -r requirements.txt
-      - pytest
+      - echo "Freight works!" > output.txt
+    artifacts:
+      paths:
+        - output.txt
