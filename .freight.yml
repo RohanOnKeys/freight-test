@@ -2,9 +2,13 @@ version: 1
 
 jobs:
   artifact:
+    stage: build
+
     image: python:3.12
+
     script:
       - echo "Freight works!" > output.txt
+
     artifacts:
       paths:
         - output.txt
